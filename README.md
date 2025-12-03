@@ -1,1 +1,2 @@
-# final_smartdata
+# final_smartdata 
+Repositorio proyecto final curso Databricks AI Smartdata
